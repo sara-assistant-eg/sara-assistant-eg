@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050F22"/><stop offset=".55" stop-color="#0A2748"/><stop offset="1" stop-color="#0C6B6E"/></linearGradient>
+<linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#6FF0E0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2EE6D0" stop-opacity=".45"/><stop offset="1" stop-color="#2EE6D0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="380" rx="18" fill="url(#bg)"/>
+<text x="40" y="54" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#7CF2E3">FRONTEND</text>
+<rect x="40" y="70" width="121" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#E34F26" stroke-opacity=".7"/>
+<circle cx="66" cy="95" r="7" fill="#E34F26"/>
+<text x="84" y="102" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">HTML5</text>
+<rect x="177" y="70" width="108" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#1572B6" stroke-opacity=".7"/>
+<circle cx="203" cy="95" r="7" fill="#1572B6"/>
+<text x="221" y="102" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">CSS3</text>
+<rect x="301" y="70" width="108" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#CC6699" stroke-opacity=".7"/>
+<circle cx="327" cy="95" r="7" fill="#CC6699"/>
+<text x="345" y="102" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">Sass</text>
+<rect x="425" y="70" width="186" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#F7DF1E" stroke-opacity=".7"/>
+<circle cx="451" cy="95" r="7" fill="#F7DF1E"/>
+<text x="469" y="102" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">JavaScript</text>
+<rect x="627" y="70" width="186" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#3178C6" stroke-opacity=".7"/>
+<circle cx="653" cy="95" r="7" fill="#3178C6"/>
+<text x="671" y="102" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">TypeScript</text>
+<rect x="829" y="70" width="121" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#61DAFB" stroke-opacity=".7"/>
+<circle cx="855" cy="95" r="7" fill="#61DAFB"/>
+<text x="873" y="102" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">React</text>
+<rect x="966" y="70" width="147" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#DD0031" stroke-opacity=".7"/>
+<circle cx="992" cy="95" r="7" fill="#DD0031"/>
+<text x="1010" y="102" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">Angular</text>
+<text x="40" y="169" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#7CF2E3">BACKEND &amp; DATA</text>
+<rect x="40" y="185" width="147" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#5FA04E" stroke-opacity=".7"/>
+<circle cx="66" cy="210" r="7" fill="#5FA04E"/>
+<text x="84" y="217" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">Node.js</text>
+<rect x="203" y="185" width="147" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#CCCCCC" stroke-opacity=".7"/>
+<circle cx="229" cy="210" r="7" fill="#CCCCCC"/>
+<text x="247" y="217" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">Express</text>
+<rect x="366" y="185" width="147" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#47A248" stroke-opacity=".7"/>
+<circle cx="392" cy="210" r="7" fill="#47A248"/>
+<text x="410" y="217" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">MongoDB</text>
+<rect x="529" y="185" width="134" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#FFD43B" stroke-opacity=".7"/>
+<circle cx="555" cy="210" r="7" fill="#FFD43B"/>
+<text x="573" y="217" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">Python</text>
+<rect x="679" y="185" width="160" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#3FCF8E" stroke-opacity=".7"/>
+<circle cx="705" cy="210" r="7" fill="#3FCF8E"/>
+<text x="723" y="217" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">Supabase</text>
+<text x="40" y="284" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#7CF2E3">TOOLS &amp; PLATFORMS</text>
+<rect x="40" y="300" width="95" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#F05032" stroke-opacity=".7"/>
+<circle cx="66" cy="325" r="7" fill="#F05032"/>
+<text x="84" y="332" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">Git</text>
+<rect x="151" y="300" width="134" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".7"/>
+<circle cx="177" cy="325" r="7" fill="#FFFFFF"/>
+<text x="195" y="332" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">GitHub</text>
+<rect x="301" y="300" width="134" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".7"/>
+<circle cx="327" cy="325" r="7" fill="#FFFFFF"/>
+<text x="345" y="332" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">Vercel</text>
+<rect x="451" y="300" width="121" height="50" rx="25" fill="#fff" fill-opacity=".08" stroke="#EA4335" stroke-opacity=".7"/>
+<circle cx="477" cy="325" r="7" fill="#EA4335"/>
+<text x="495" y="332" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fff">Gmail</text>
+</svg>
