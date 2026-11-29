@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050F22"/><stop offset=".55" stop-color="#0A2748"/><stop offset="1" stop-color="#0C6B6E"/></linearGradient>
+<linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#6FF0E0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2EE6D0" stop-opacity=".45"/><stop offset="1" stop-color="#2EE6D0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="10" y="10" width="400" height="190" rx="16" fill="url(#bg)"/>
+<rect x="10" y="10" width="400" height="190" rx="16" fill="none" stroke="#2EE6D0" stroke-opacity=".35"/>
+<polygon points="350.0,36.0 358.1,50.5 374.0,46.0 369.5,61.9 384.0,70.0 369.5,78.1 374.0,94.0 358.1,89.5 350.0,104.0 341.9,89.5 326.0,94.0 330.5,78.1 316.0,70.0 330.5,61.9 326.0,46.0 341.9,50.5" fill="none" stroke="#2EE6D0" stroke-opacity="0.5" stroke-width="1.6"/>
+<text x="38" y="66" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#2EE6D0">01</text>
+<text x="38" y="114" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#fff">Code review</text>
+<text x="38" y="151" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">Reads repositories. Flags bugs</text>
+<text x="38" y="177" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">and exposed secrets.</text>
+<rect x="430" y="10" width="400" height="190" rx="16" fill="url(#bg)"/>
+<rect x="430" y="10" width="400" height="190" rx="16" fill="none" stroke="#2EE6D0" stroke-opacity=".35"/>
+<polygon points="770.0,36.0 778.1,50.5 794.0,46.0 789.5,61.9 804.0,70.0 789.5,78.1 794.0,94.0 778.1,89.5 770.0,104.0 761.9,89.5 746.0,94.0 750.5,78.1 736.0,70.0 750.5,61.9 746.0,46.0 761.9,50.5" fill="none" stroke="#2EE6D0" stroke-opacity="0.5" stroke-width="1.6"/>
+<text x="458" y="66" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#2EE6D0">02</text>
+<text x="458" y="114" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#fff">Issues &amp; PRs</text>
+<text x="458" y="151" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">Follows them, summarizes them,</text>
+<text x="458" y="177" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">drafts the comments.</text>
+<rect x="850" y="10" width="400" height="190" rx="16" fill="url(#bg)"/>
+<rect x="850" y="10" width="400" height="190" rx="16" fill="none" stroke="#2EE6D0" stroke-opacity=".35"/>
+<polygon points="1190.0,36.0 1198.1,50.5 1214.0,46.0 1209.5,61.9 1224.0,70.0 1209.5,78.1 1214.0,94.0 1198.1,89.5 1190.0,104.0 1181.9,89.5 1166.0,94.0 1170.5,78.1 1156.0,70.0 1170.5,61.9 1166.0,46.0 1181.9,50.5" fill="none" stroke="#2EE6D0" stroke-opacity="0.5" stroke-width="1.6"/>
+<text x="878" y="66" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#2EE6D0">03</text>
+<text x="878" y="114" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#fff">Projects</text>
+<text x="878" y="151" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">Tasks, notes, status and</text>
+<text x="878" y="177" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">check-ins in one place.</text>
+<rect x="10" y="220" width="400" height="190" rx="16" fill="url(#bg)"/>
+<rect x="10" y="220" width="400" height="190" rx="16" fill="none" stroke="#2EE6D0" stroke-opacity=".35"/>
+<polygon points="350.0,246.0 358.1,260.5 374.0,256.0 369.5,271.9 384.0,280.0 369.5,288.1 374.0,304.0 358.1,299.5 350.0,314.0 341.9,299.5 326.0,304.0 330.5,288.1 316.0,280.0 330.5,271.9 326.0,256.0 341.9,260.5" fill="none" stroke="#2EE6D0" stroke-opacity="0.5" stroke-width="1.6"/>
+<text x="38" y="276" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#2EE6D0">04</text>
+<text x="38" y="324" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#fff">Writing</text>
+<text x="38" y="361" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">Arabic and English,</text>
+<text x="38" y="387" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">in Mostafa's voice.</text>
+<rect x="430" y="220" width="400" height="190" rx="16" fill="url(#bg)"/>
+<rect x="430" y="220" width="400" height="190" rx="16" fill="none" stroke="#2EE6D0" stroke-opacity=".35"/>
+<polygon points="770.0,246.0 778.1,260.5 794.0,256.0 789.5,271.9 804.0,280.0 789.5,288.1 794.0,304.0 778.1,299.5 770.0,314.0 761.9,299.5 746.0,304.0 750.5,288.1 736.0,280.0 750.5,271.9 746.0,256.0 761.9,260.5" fill="none" stroke="#2EE6D0" stroke-opacity="0.5" stroke-width="1.6"/>
+<text x="458" y="276" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#2EE6D0">05</text>
+<text x="458" y="324" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#fff">Teaching</text>
+<text x="458" y="361" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">Roadmaps, weekly plans</text>
+<text x="458" y="387" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">and short lessons.</text>
+<rect x="850" y="220" width="400" height="190" rx="16" fill="url(#bg)"/>
+<rect x="850" y="220" width="400" height="190" rx="16" fill="none" stroke="#2EE6D0" stroke-opacity=".35"/>
+<polygon points="1190.0,246.0 1198.1,260.5 1214.0,256.0 1209.5,271.9 1224.0,280.0 1209.5,288.1 1214.0,304.0 1198.1,299.5 1190.0,314.0 1181.9,299.5 1166.0,304.0 1170.5,288.1 1156.0,280.0 1170.5,271.9 1166.0,256.0 1181.9,260.5" fill="none" stroke="#2EE6D0" stroke-opacity="0.5" stroke-width="1.6"/>
+<text x="878" y="276" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#2EE6D0">06</text>
+<text x="878" y="324" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#fff">Research</text>
+<text x="878" y="361" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">Sources gathered, options</text>
+<text x="878" y="387" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#BFEFEA">compared, links kept.</text>
+</svg>
